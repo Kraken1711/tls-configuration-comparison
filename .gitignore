@@ -1,0 +1,3 @@
+# never commit private keys, even for a lab
+*.key
+*.pem
